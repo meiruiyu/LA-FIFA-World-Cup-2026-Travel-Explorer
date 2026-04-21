@@ -126,11 +126,11 @@ const PLACE_URLS = {
 };
 
 const FALLBACK_IMAGES = {
-  hotels: "images/hotel.jpg",
-  restaurants: "images/Resturant.jpg",
-  events: "images/fanevent.jpg",
-  shows: "images/shows.jpg",
-  attractions: "images/attraction.jpg",
+  hotels: "/images/hotel.jpg",
+  restaurants: "/images/Resturant.jpg",
+  events: "/images/fanevent.jpg",
+  shows: "/images/shows.jpg",
+  attractions: "/images/attraction.jpg",
 };
 
 function keyFor(value = "") {
@@ -144,7 +144,7 @@ function screenshotFor(url) {
 
 export function mediaForPlace(name, category, officialUrl = "") {
   const url = officialUrl || PLACE_URLS[keyFor(name)] || "";
-  const fallbackImage = FALLBACK_IMAGES[category] || "images/LA5.jpg";
+  const fallbackImage = FALLBACK_IMAGES[category] || "/images/LA5.jpg";
   return {
     officialUrl: url,
     fallbackImage,

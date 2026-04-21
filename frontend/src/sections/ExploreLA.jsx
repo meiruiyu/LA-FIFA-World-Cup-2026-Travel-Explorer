@@ -134,7 +134,7 @@ export default function ExploreLA({ data, apiReady, apiError, onGoJourney, onPic
       {!activeCategory ? (
         <div className="lg-grid">
           {EXPLORE_CARDS.map((card, i) => card.photo ? (
-            <div key={i} className={`lg-photo ${card.cls || ""}`} style={{ "--lg-img": `url('images/${card.img}')` }} aria-hidden="true" />
+            <div key={i} className={`lg-photo ${card.cls || ""}`} style={{ "--lg-img": `url('/images/${card.img}')` }} aria-hidden="true" />
           ) : (
             <button
               key={card.category}
@@ -142,7 +142,7 @@ export default function ExploreLA({ data, apiReady, apiError, onGoJourney, onPic
               type="button"
               onClick={() => openCategory(card.category)}
               aria-label={`Open ${card.label}`}
-              style={{ "--lg-img": `url('images/${card.img}')` }}
+              style={{ "--lg-img": `url('/images/${card.img}')` }}
             >
               <span className="lg-card-inner">
                 <span className="lg-face lg-front" />

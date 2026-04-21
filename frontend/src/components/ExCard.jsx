@@ -16,7 +16,7 @@ export default function ExCard({ item, category, selected, onToggle, index }) {
       <div
         className={`ex-card-thumb${item.officialUrl ? " ex-card-thumb--link" : ""}`}
         style={{
-          backgroundImage: `linear-gradient(rgba(0,0,0,.18), rgba(0,0,0,.32)), url('${item.fallbackImage || "images/LA5.jpg"}')`,
+          backgroundImage: `linear-gradient(rgba(0,0,0,.18), rgba(0,0,0,.32)), url('${item.fallbackImage || "/images/LA5.jpg"}')`,
           backgroundColor: CATEGORY_COLORS[category] || "#111",
         }}
         title={item.officialUrl ? "Open official website" : "Official website not available in the dataset"}

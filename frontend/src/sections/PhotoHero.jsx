@@ -15,7 +15,7 @@ export default function PhotoHero() {
   return (
     <div id="photo-hero">
       {SLIDES.map((slide, i) => (
-        <div key={slide} className={`ph-slide ${i === current ? "active" : ""}`} style={{ backgroundImage: `url('images/${slide}')` }} />
+        <div key={slide} className={`ph-slide ${i === current ? "active" : ""}`} style={{ backgroundImage: `url('/images/${slide}')` }} />
       ))}
       <div className="ph-overlay" />
       <div className="ph-text">

@@ -835,7 +835,7 @@
         --ms-table-width: min(820px, calc(100vw - 420px));
         background:
           linear-gradient(rgba(245, 243, 238, 0.58), rgba(245, 243, 238, 0.68)),
-          url("../images/match.jpg") center / cover no-repeat;
+          url("/images/match.jpg") center / cover no-repeat;
         display: flex;
         flex-direction: column;
         position: relative;
@@ -1443,7 +1443,7 @@
       #itinerary {
         background:
           linear-gradient(180deg, rgba(255,255,255,0.48), rgba(247,246,242,0.58)),
-          url("../images/journey.jpg") center / cover no-repeat;
+          url("/images/journey.jpg") center / cover no-repeat;
       }
 
       .journey-section {
